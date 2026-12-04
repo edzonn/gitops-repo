@@ -11,7 +11,7 @@ As a proposed action, we recommend upgrading MySQL to the latest available versi
 
 We will keep you updated on the next steps.
 
-
+We recommend holding off on enabling the lifecycle rule for now while we review the data usage and existing dependencies to avoid accidentally deleting important files or affecting ongoing operations.
 
 =====
 We would like to inform you that we have received a CVE notification regarding MySQL Server. Upon checking, our current MySQL version (8.4.9) is among the affected versions, and the advisory indicates that all versions are impacted.
